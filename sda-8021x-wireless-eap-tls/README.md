@@ -17,4 +17,8 @@ Certificate-based wireless authentication inside the SDA fabric: a Windows clien
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/542ec157-e923-47f5-919f-594fa1e1251a
+
+
