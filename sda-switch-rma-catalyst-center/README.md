@@ -17,4 +17,8 @@ Replacing a failed SDA fabric switch through Catalyst Center's RMA workflow: mar
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/c30be86c-ee7b-4277-814a-be174a4267e3
+
+
