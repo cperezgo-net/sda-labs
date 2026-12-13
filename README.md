@@ -20,6 +20,12 @@ Hands-on Cisco SD-Access labs built in EVE-NG — fabric design, wireless integr
 - [Connect DC cEdges to SD-WAN Controllers — FQDN & eBGP](dc-cedges-sdwan-controllers-ebgp/)
 - [SD-WAN Controllers in a DMZ — FTD Twice NAT](sdwan-controllers-dmz-ftd-twice-nat/)
 - [Build an SD-WAN & FTD DMZ Lab, Part 1](sdwan-ftd-dmz-lab-part1/)
+- [L2 Flooding in SDA](sda-l2-flooding/)
+- [LAN Automation with Catalyst Center, Part 2](catalyst-center-lan-automation-part2/)
+- [Multicast Headend Replication in SDA](sda-multicast-headend-replication/)
+- [SDA with Catalyst Center, vWLC, AP & 802.1X](sda-catalyst-center-vwlc-8021x/)
+- [SDA vWLC 802.1X Part 2 — Wireless Testing](sda-vwlc-wireless-testing-part2/)
+- [CCIE Enterprise — DNA Center, SDA, ISE & 802.1X Integration](ccie-sda-ise-8021x-integration/)
 
 ▶️ **All videos:** https://www.youtube.com/@cperezgo
 👤 **Profile:** https://github.com/cperezgo-net
