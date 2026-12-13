@@ -17,4 +17,8 @@ Building a custom endpoint profiling policy in Cisco ISE to recognize lab endpoi
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/467aacad-c449-432f-bbeb-bb6b555801d9
+
+
