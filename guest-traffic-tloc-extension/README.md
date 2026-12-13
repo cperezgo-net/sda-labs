@@ -17,4 +17,8 @@ Routing SDA guest traffic out of the branch over a TLOC extension: the fabric-in
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/10c4a61f-af98-4dac-8d6c-aa3695dfd3b9
+
+
