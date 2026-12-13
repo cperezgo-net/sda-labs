@@ -17,4 +17,8 @@ Zero-touch onboarding of a new SDA switch through Catalyst Center Plug and Play:
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/988f2167-b0db-4eab-8ef5-12ee13d7a1c0
+
+
