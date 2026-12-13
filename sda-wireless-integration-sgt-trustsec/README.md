@@ -18,4 +18,8 @@ How wireless integrates into the SDA fabric with identity-based security: wirele
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/754891f2-d9b8-4620-a78c-53f2ea945c1b
+
+
