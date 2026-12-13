@@ -17,4 +17,8 @@ A security-focused SDA lab in EVE-NG centered on Cisco ISE policy: wired 802.1X 
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/db07d434-3d3d-40c7-8938-d1269f37e66d
+
+
