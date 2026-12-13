@@ -17,4 +17,7 @@ Multicast in the Cisco SDA fabric with headend replication: receivers join the g
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/9c644199-8a03-4b3e-a6c4-c641d4b743e3
+
