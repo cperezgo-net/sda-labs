@@ -17,4 +17,7 @@ Building the SDA wireless lab in EVE-NG: the virtual Catalyst 9800 WLC and acces
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/b8948331-6449-4678-917f-33ba8f75a316
+
