@@ -21,4 +21,8 @@ A complete Cisco SDA wireless guest access deployment in EVE-NG — from the ini
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/5f6fd0f6-35bf-463f-8d60-168be0761e50
+
+
