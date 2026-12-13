@@ -17,4 +17,8 @@ Integrating a Cisco SDA fabric-in-a-box site with SD-WAN in EVE-NG: provisioning
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/b493884a-4f6c-4ca1-8357-c14f5c7aeae1
+
+
