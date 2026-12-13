@@ -17,4 +17,7 @@ Enabling Layer 2 flooding in the Cisco SDA fabric from Catalyst Center: the anyc
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/78023bd5-1a02-4b31-b876-beccdedc2403
+
