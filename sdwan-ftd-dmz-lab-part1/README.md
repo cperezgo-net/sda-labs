@@ -17,4 +17,8 @@ Part 1 of building the SD-WAN and FTD DMZ lab in EVE-NG: the full topology with 
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/2f20c0b7-e2de-444b-8b43-9f306f524952
+
+
