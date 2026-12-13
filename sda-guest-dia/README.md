@@ -17,4 +17,8 @@ Isolating SDA guest traffic with Direct Internet Access in EVE-NG: the guest VN 
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/e16373ea-8a66-40eb-a92a-020506cb9d7f
+
+
