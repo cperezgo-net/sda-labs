@@ -17,4 +17,8 @@ Placing the Cisco SD-WAN controllers (vManage, vSmart, vBond) in a DMZ behind an
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/447a99c1-501d-436e-b0f9-e2c95dddbc1d
+
+
