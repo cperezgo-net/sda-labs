@@ -14,6 +14,12 @@ Hands-on Cisco SD-Access labs built in EVE-NG — fabric design, wireless integr
 - [ISE Custom Profiling Policy — Match MAC & Assign SGT](ise-custom-profiling-policy/)
 - [Zero-Touch SDA Switch PnP & Device Templates](sda-switch-pnp-device-templates/)
 - [SDA Switch RMA in Catalyst Center](sda-switch-rma-catalyst-center/)
+- [ISE, SDA, DNAC, SGT & TrustSec Security Lab](ise-sda-trustsec-security-lab/)
+- [Why Your AP Won't Join the 9800 WLC in SDA](ap-wont-join-9800-wlc-sda/)
+- [Route Guest Traffic Over a TLOC Extension](guest-traffic-tloc-extension/)
+- [Connect DC cEdges to SD-WAN Controllers — FQDN & eBGP](dc-cedges-sdwan-controllers-ebgp/)
+- [SD-WAN Controllers in a DMZ — FTD Twice NAT](sdwan-controllers-dmz-ftd-twice-nat/)
+- [Build an SD-WAN & FTD DMZ Lab, Part 1](sdwan-ftd-dmz-lab-part1/)
 
 ▶️ **All videos:** https://www.youtube.com/@cperezgo
 👤 **Profile:** https://github.com/cperezgo-net
