@@ -17,4 +17,7 @@ Running a LAN Automation session in Cisco Catalyst Center to bring up the SDA un
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/e945a44b-dc6f-4523-8ed6-d5fd4dd767e2
+
