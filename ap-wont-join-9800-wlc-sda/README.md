@@ -17,4 +17,8 @@ Troubleshooting an AP that will not join the Catalyst 9800 WLC in the SDA lab: C
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/cd35db1d-9323-4ae3-b8a5-62e002a68556
+
+
