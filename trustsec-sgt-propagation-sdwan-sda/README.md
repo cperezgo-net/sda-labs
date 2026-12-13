@@ -17,4 +17,8 @@ Carrying TrustSec Security Group Tags end to end across the SDA fabric and the S
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/058a5266-7906-4843-bcbc-1fa2c864a12e
+
+
