@@ -17,4 +17,8 @@ Connecting the data center cEdges to the SD-WAN controllers in EVE-NG, with the 
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/cf6ee262-c032-481e-80c4-fc798824a62e
+
+
