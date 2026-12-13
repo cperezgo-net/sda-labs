@@ -17,4 +17,7 @@ Testing wireless in the SDA lab: clients authenticate through the vWLC and Cisco
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/f521ac60-e32e-437e-9533-270cc9444b3b
+
