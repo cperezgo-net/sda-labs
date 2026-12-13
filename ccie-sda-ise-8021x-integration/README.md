@@ -17,4 +17,7 @@ Identity integration in the SDA lab: wired 802.1X and MAB sessions authenticate 
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/e4612202-4546-4503-861b-799b445b43e2
+
