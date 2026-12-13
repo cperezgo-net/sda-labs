@@ -17,4 +17,8 @@ Extending a TLOC between two SD-WAN edge routers at a branch so a single transpo
 
 **Preview (first 75 seconds):**
 
-[PREVIEW_VIDEO]
+
+
+https://github.com/user-attachments/assets/545ee97d-c78c-4e88-9219-058ddb7f5468
+
+
